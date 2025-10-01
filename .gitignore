@@ -1,0 +1,14 @@
+./venv
+Dockerfile
+anotacoes.md
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+script_s3/
+localstack/tmp/lambda/scripts/
+jupyter/
+localstack/tmp/lambda/package/
+localstack/tmp/lambda/package_clientes/
+localstack/tmp/lambda/package_netflix/
+localstack/tmp/lambda/function_clientes.zip
+localstack/tmp/lambda/function_netflix.zip
